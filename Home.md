@@ -1,3 +1,3 @@
 Welcome to the OOP-Lab-Instructions wiki!
 
-[Java EE SDK Installation]
+[[Java EE SDK Installation]]
