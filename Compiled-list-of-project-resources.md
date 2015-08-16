@@ -11,12 +11,12 @@ https://github.com/substack/browserify-handbook
 http://requirebin.com   
 
 ###NodeJS
-http://expressjs.com/
-[REST with Node.js](https://www.youtube.com/watch?v=APO3fFH7osw)
-[Node.js from scratch: REST API](https://www.youtube.com/watch?v=L5KwFQOXrY4)
+http://expressjs.com/   
+[REST with Node.js](https://www.youtube.com/watch?v=APO3fFH7osw)   
+[Node.js from scratch: REST API](https://www.youtube.com/watch?v=L5KwFQOXrY4)   
 
 ###Server-side JavaScript Libraries/Modules
-[Node.js tutorial with Ryan Dahl](https://www.youtube.com/watch?v=eqlZD21DME0)
+[Node.js tutorial with Ryan Dahl](https://www.youtube.com/watch?v=eqlZD21DME0)   
 http://jakejs.com/   
 http://howtonode.org/intro-to-jake   
 http://www.cappuccino-project.org/blog/2010/04/introducing-jake-a-build-tool-for-javascript.html   
