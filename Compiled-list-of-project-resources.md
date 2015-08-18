@@ -66,7 +66,7 @@ http://alistapart.com/
 http://getskeleton.com/   
 http://semantic-ui.com/   
 http://www.yaml.de/   
-
+MIT6.148 Web Programming Competition Videos [2015](https://www.youtube.com/channel/UCS2pbR9gJpaT6HIcQNT2QQQ/videos) [2013](http://6.470.scripts.mit.edu/2013/home/index)(HTML/CSS basics explained well)
 
 ###IDEs / Frameworks
 https://developer.mozilla.org/en-US/docs/Tools   
